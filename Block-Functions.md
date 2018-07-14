@@ -19,7 +19,7 @@ var block = blockOf("minecraft:anvil");
 
 ## getBlockFromLocation
 
-Used to get the BlockState present at the specified location.
+Used to get the `BlockState` present at the specified location.
 
 #### Signature:
 ```javascript
@@ -34,7 +34,7 @@ var block = getBlockFromLocation(location);
 
 ## setBlockAtLocation
 
-Used to change the BlockState at the specified location
+Used to change the `BlockState` at the specified location
 
 #### Signature:
 ```javascript
