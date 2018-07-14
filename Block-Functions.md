@@ -4,9 +4,9 @@ Block functions are meant to create, modify and remove blocks from a World. It m
 
 ## blockOf
 
-#### Syntax:
+#### Signature:
 ```javascript
-blockOf(String blockTypeId);
+BlockState blockOf(String blockTypeId);
 ```
 
 #### Example:
@@ -15,3 +15,28 @@ blockOf(String blockTypeId);
 var block = blockOf("minecraft:anvil");
 ```
 
+## getBlockFromLocation
+
+#### Syntax:
+```javascript
+BlockState getBlockFromLocation(Location location);
+```
+
+#### Example:
+```javascript
+var location = locationOf( getWorldFromName("world"), 100, 50, 100 );
+var block = getBlockFromLocation(location);
+```
+
+## setBlockAtLocation
+
+#### Syntax:
+```javascript
+boolean setBlockAtLocation(Location location, BlockState block);
+```
+
+#### Example:
+```javascript
+var location = locationOf( getWorldFromName("world"), 100, 50, 100 );
+var success = setBlockAtLocation( location, blockOf("minecraft:anvil") );
+```
