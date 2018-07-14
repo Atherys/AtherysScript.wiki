@@ -17,7 +17,7 @@ var block = blockOf("minecraft:anvil");
 
 ## getBlockFromLocation
 
-#### Syntax:
+#### Signature:
 ```javascript
 BlockState getBlockFromLocation(Location location);
 ```
@@ -30,7 +30,7 @@ var block = getBlockFromLocation(location);
 
 ## setBlockAtLocation
 
-#### Syntax:
+#### Signature:
 ```javascript
 boolean setBlockAtLocation(Location location, BlockState block);
 ```
