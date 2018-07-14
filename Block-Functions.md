@@ -4,6 +4,8 @@ Block functions are meant to create, modify and remove blocks from a World. It m
 
 ## blockOf
 
+Used to create a new [`BlockState`](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/block/BlockState.html) from a block type id.
+
 #### Signature:
 ```javascript
 BlockState blockOf(String blockTypeId);
