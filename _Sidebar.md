@@ -12,4 +12,4 @@
   * [Task Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Task-Functions)
   * [Text Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Text-Functions)
   * [Utility Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Utility-Functions)
-* The **srun** Command
+* [The **srun** Command](https://github.com/Atherys-Horizons/AtherysScript/wiki/2.-The--srun-Command)
