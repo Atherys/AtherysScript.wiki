@@ -48,4 +48,4 @@ A function in javascript can be defined by using the `function` keyword, followe
 
 Functions can also return values. That is the purpose of the `return` keyword. The value returned can be a literal ( like `5.0`, `true`, `"Hello"`, etc. ), or a variable.
 
-The primary use of user-defined functions is to simplify your code. It is much more readable to call a function, than to copy-paste the same code all over.
+The primary use of user-defined functions is to simplify your code. It is much more readable to call a function, than to copy-paste the same code all over. AScript defines many functions that can be used to interact with the Minecraft world. These range from getting the block from a location to teleporting a player.
