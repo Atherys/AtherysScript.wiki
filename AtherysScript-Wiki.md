@@ -1,5 +1,3 @@
-# AtherysScript Wiki
-
 The one-stop shop for all your AScript documentation needs. Yes, that's right, the short version of "AtherysScript" is "AScript".
 
 ## Basic Introduction
