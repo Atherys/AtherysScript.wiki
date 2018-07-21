@@ -3,7 +3,7 @@
 * [Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/1.-Functions-Home)
   * [Block Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Block-Functions)
   * [Damage Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Damage-Functions)
-  * [EntityFunctions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Entity-Functions)
+  * [Entity Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Entity-Functions)
   * [Event Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Event-Functions)
   * [Item Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Item-Functions)
   * [Potion Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Potion-Functions)
