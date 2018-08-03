@@ -29,6 +29,7 @@ TextColor color(String textColorId)
 ### Example:
 ```javascript
 var gold = color("gold");
+```
 
 ## style
 
