@@ -1,4 +1,4 @@
-Entity functions allow you to interact with entities. Entities are identified primarily by their Unique Identifier.
+Entity functions allow you to interact with entities. 
 * [createEntity](#createentity)
 * [spawnEntity](#spawnentity)
 * [healEntity](#healentity)
