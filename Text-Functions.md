@@ -14,7 +14,7 @@ Text textOf(Object[] objects)
 
 ### Example:
 ```javascript
-var message = textOf(color("aqua"), "Hello!", color("gold"), style("minecraft:bold"), "there!");
+var message = textOf(color("aqua"), "Hello ", color("gold"), style("minecraft:bold"), "there!");
 ```
 
 ## color
