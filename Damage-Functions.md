@@ -1,4 +1,4 @@
-Damage functions let you create sources of damage with which to damage entities, using the [damageEntity](https://github.com/Atherys-Horizons/AtherysScript/wiki/Entity-Functions/#damageEntity) function.
+Damage functions let you create sources of damage with which to damage entities, using the [damageEntity](https://github.com/Atherys-Horizons/AtherysScript/wiki/Entity-Functions#damageEntity) function.
 * [buildDamage](#builddamage)
 * [blockDamageBuilder](#blockdamagebuilder)
 * [fallingBlockDamageBuilder](#fallingblockdamagebuilder)
