@@ -1,3 +1,4 @@
+Particle functions allow you to build and spawn particles. 
 * [spawnParticles](#spawnparticles)
 * [particleBuilder](#particlebuilder)
 * [buildParticleEffect](#buildparticleeffect)
