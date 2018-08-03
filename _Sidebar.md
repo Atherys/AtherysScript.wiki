@@ -15,4 +15,4 @@
   * [Particle Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Particle-Functions)
   * [Sound Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Sound-Functions)
   * [Utility Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Utility-Functions)
-* [The **srun** Command](https://github.com/Atherys-Horizons/AtherysScript/wiki/2.-The--srun-Command)
+* [The **srun** Command](https://github.com/Atherys-Horizons/AtherysScript/wiki/The-srun-Command)
