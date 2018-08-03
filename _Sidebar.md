@@ -1,6 +1,6 @@
 * [Home](https://github.com/Atherys-Horizons/AtherysScript/wiki)
   * [JavaScript Programming](https://github.com/Atherys-Horizons/AtherysScript/wiki/A-bear-bones-introduction-to-programming-with-JavaScript)
-* [Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/1.-Functions-Home)
+* [Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Functions)
   * [Block Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Block-Functions)
   * [Damage Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Damage-Functions)
   * [Entity Functions](https://github.com/Atherys-Horizons/AtherysScript/wiki/Entity-Functions)
