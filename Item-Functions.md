@@ -1,3 +1,5 @@
+Item functions allow you to create and manipulate items easily. 
+
 * [createItemStack](#createitemstack)
 * [getItemStackEnchants](#getitemstackenchants)
 * [getItemStackDisplayName](#getitemstackdisplayname)
