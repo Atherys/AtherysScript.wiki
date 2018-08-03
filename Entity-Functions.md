@@ -1,3 +1,4 @@
+Entity functions allow you to interact with entities. 
 * [createEntity](#createentity)
 * [spawnEntity](#spawnentity)
 * [healEntity](#healentity)
